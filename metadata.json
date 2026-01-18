@@ -1,0 +1,7 @@
+{
+  "name": "BHARAT LEKHAK",
+  "description": "A premium Indian literature and story publishing platform where writers publish stories and readers discover, read, and connect.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
